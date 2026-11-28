@@ -34,9 +34,9 @@
 ## 🧰 Tools & Skills
 
 **Security:** Splunk · Google SecOps (Chronicle) · Wireshark · tcpdump · Suricata · Nmap · Kali Linux
-**Networking:** TCP/IP · OSI model · OSPF · VLANs · network design
-**Programming & Data:** Python · SQL · C · C#
-**Other:** Linux · VirtualBox · software QA testing
+<br>**Networking:** TCP/IP · OSI model · OSPF · VLANs · network design
+<br>**Programming & Data:** Python · SQL · C · C#
+<br>**Other:** Linux · VirtualBox · software QA testing
 
 ## 🚀 Featured Work
 
