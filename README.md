@@ -6,7 +6,7 @@
 
 ### Aspiring SOC Analyst · Cybersecurity · Computer Information Technology @ Minnesota State University, Mankato
 
-![Open to Work](https://img.shields.io/badge/%23OPENTOWORK-Cybersecurity%20%26%20IT%20Internships-2E7D32?style=for-the-badge)
+
 
 [![Email](https://img.shields.io/badge/Email-marcbadouqlf%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:marcbadouqlf@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marcbadou-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcbadou/)
@@ -21,7 +21,7 @@
 - 🎓 Senior in **Computer Information Technology** at Minnesota State University, Mankato (B.S. expected Spring 2027), minor in Technical Communication
 - 🛡️ Focused on **blue-team security**: detecting, investigating, and documenting incidents
 - 🌍 Bilingual in **French and English**
-- 🔭 Looking for **IT / cybersecurity internships** and entry-level SOC roles
+
 
 ## 📜 Certifications
 
