@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/MarcQLF.png" width="180" style="border-radius:50%" alt="Marc Badou"/>
+
 
 # Hi, I'm Marc Badou 👋
 
